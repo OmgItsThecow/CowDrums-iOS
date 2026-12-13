@@ -1,0 +1,73 @@
+name: Build & Release CowDrums iOS IPA
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-ios:
+    runs-on: macos-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Install XcodeGen
+        run: brew install xcodegen
+
+      - name: Generate Xcode Project
+        run: xcodegen generate
+
+      - name: Build Unsigned iOS App
+        env:
+          VER_NAME: "1.0.${{ github.run_number }}"
+          VER_CODE: "${{ github.run_number }}"
+        run: |
+          xcodebuild \
+            -project CowDrums.xcodeproj \
+            -scheme CowDrums \
+            -configuration Release \
+            -sdk iphoneos \
+            -destination 'generic/platform=iOS' \
+            -derivedDataPath build \
+            MARKETING_VERSION="${VER_NAME}" \
+            CURRENT_PROJECT_VERSION="${VER_CODE}" \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGNING_REQUIRED=NO \
+            CODE_SIGN_IDENTITY="" \
+            build
+
+      - name: Package Unsigned IPA
+        env:
+          VER_NAME: "1.0.${{ github.run_number }}"
+        run: |
+          APP_PATH="build/Build/Products/Release-iphoneos/CowDrums.app"
+          mkdir -p dist/Payload
+          cp -R "${APP_PATH}" dist/Payload/
+          cd dist
+          zip -r "CowDrums-v${VER_NAME}.ipa" Payload
+          ls -lh "CowDrums-v${VER_NAME}.ipa"
+
+      - name: Upload CowDrums iOS IPA Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: CowDrums-iOS-IPA
+          path: dist/CowDrums-v*.ipa
+
+      - name: Publish GitHub Release
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: v1.0.${{ github.run_number }}
+          name: CowDrums iOS v1.0.${{ github.run_number }}
+          body: |
+            Unsigned `.ipa` build of **CowDrums for iOS** (SwiftUI + AVAudioEngine + CoreMIDI).
+
+            Install on iPhone or iPad using **AltStore**, **SideStore**, **Sideloadly**, or **TrollStore**.
+          files: dist/CowDrums-v*.ipa
