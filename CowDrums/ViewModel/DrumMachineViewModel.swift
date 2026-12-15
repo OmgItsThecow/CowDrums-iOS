@@ -228,6 +228,17 @@ final class DrumMachineViewModel: ObservableObject {
                     self.triggerBassNote(note, velocity: velocity)
                 } else if let inst = DrumInstrument.allCases.first(where: { (self.padConfigs[$0]?.midiInputNote ?? $0.gmNote) == note }) {
                     self.triggerPad(inst, velocity: velocity)
+                } else if channel == 0 && velocity > 0 {
+                    switch note {
+                    case 94: self.handleMidiTransport(.playPause)
+                    case 93: self.handleMidiTransport(.stop)
+                    case 95: self.handleMidiTransport(.record)
+                    case 91: self.handleMidiTransport(.rewind)
+                    case 92: self.handleMidiTransport(.forward)
+                    case 86: self.handleMidiTransport(.cycle)
+                    case 89: self.handleMidiTransport(.metronome)
+                    default: break
+                    }
                 }
             }
         }
@@ -237,7 +248,45 @@ final class DrumMachineViewModel: ObservableObject {
                 self.releaseBassNote(note)
             }
         }
+        midiManager.onControlChange = { [weak self] _, cc, value in
+            DispatchQueue.main.async {
+                guard let self else { return }
+                switch cc {
+                case 30: self.updateMixerEffects { $0.filterCutoff = value }
+                case 31: self.updateMixerEffects { $0.filterResonance = value }
+                case 32: self.updateMixerEffects { $0.reverbMix = value }
+                case 33: self.updateMixerEffects { $0.delayMix = value }
+                case 34: self.updateMixerEffects { $0.delayFeedback = value }
+                case 35, 1: self.updateMixerEffects { $0.drive = value }
+                case 37, 7: self.updateMixerEffects { $0.masterVolume = value }
+                case 115 where value >= 0.5: self.handleMidiTransport(.rewind)
+                case 116 where value >= 0.5: self.handleMidiTransport(.forward)
+                case 117 where value >= 0.5: self.handleMidiTransport(.stop)
+                case 118 where value >= 0.5: self.handleMidiTransport(.playPause)
+                case 119 where value >= 0.5: self.handleMidiTransport(.record)
+                default: break
+                }
+            }
+        }
+        midiManager.onTransport = { [weak self] action in
+            DispatchQueue.main.async {
+                self?.handleMidiTransport(action)
+            }
+        }
         midiManager.start()
+    }
+
+    private func handleMidiTransport(_ action: MidiTransportAction) {
+        switch action {
+        case .playPause: togglePlay()
+        case .start: if !isPlaying { togglePlay() }
+        case .stop: stopPlayback()
+        case .record: toggleLiveRecord()
+        case .rewind: stepBuiltInKit(-1)
+        case .forward: stepBuiltInKit(1)
+        case .cycle: autoFillEvery4Bars.toggle(); pushSequencerSnapshot()
+        case .metronome: toggleMetronome()
+        }
     }
 
     // MARK: - Transport & Presets
