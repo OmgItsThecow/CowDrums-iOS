@@ -1,3 +1,5 @@
+[English](README.md) | [Español](README.es.md)
+
 # CowDrums for iOS
 
 Native **SwiftUI + AVAudioEngine + CoreMIDI** SoundFont (`.sf2`) drum machine, expressive bass, step sequencer, mixer, and master FX rack for iPhone and iPad.
