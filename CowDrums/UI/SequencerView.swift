@@ -1,7 +1,11 @@
 import SwiftUI
+import UniformTypeIdentifiers
 
 struct SequencerView: View {
     @EnvironmentObject var vm: DrumMachineViewModel
+    @State private var wavTargetInstrument: DrumInstrument? = nil
+    @State private var showWavImporter = false
+    @State private var exportedItem: ExportedFile? = nil
 
     private var pattern: StepPattern {
         vm.activePreset.patternFor(vm.selectedSlot)
@@ -36,6 +40,23 @@ struct SequencerView: View {
                         .padding(.vertical, 5)
                         .background(CowColors.surfaceCard)
                         .cornerRadius(6)
+                }
+                Menu {
+                    Button("Export WAV (2 bars)") {
+                        if let url = vm.exportActivePatternWav(bars: 2) {
+                            exportedItem = ExportedFile(url: url)
+                        }
+                    }
+                    Button("Export MIDI (2 bars)") {
+                        if let url = vm.exportActivePatternMidi(bars: 2) {
+                            exportedItem = ExportedFile(url: url)
+                        }
+                    }
+                } label: {
+                    Image(systemName: "square.and.arrow.up")
+                        .font(.system(size: 14))
+                        .foregroundColor(CowColors.accentGreen)
+                        .padding(6)
                 }
                 Button {
                     vm.clearActiveSlot()
@@ -74,6 +95,10 @@ struct SequencerView: View {
                                     Button("Every 4 steps") { vm.fillPadEveryN(inst, everyN: 4) }
                                     Button("Every 2 steps") { vm.fillPadEveryN(inst, everyN: 2) }
                                     Button("Humanize") { vm.humanizePadRow(inst) }
+                                    Button("Load WAV sample") {
+                                        wavTargetInstrument = inst
+                                        showWavImporter = true
+                                    }
                                     Button("Clear row", role: .destructive) { vm.clearPadRow(inst) }
                                 } label: {
                                     Text(inst.shortName)
@@ -108,6 +133,20 @@ struct SequencerView: View {
                 }
             }
         }
+        .fileImporter(
+            isPresented: $showWavImporter,
+            allowedContentTypes: [.wav],
+            allowsMultipleSelection: false
+        ) { result in
+            if case .success(let urls) = result,
+               let url = urls.first,
+               let inst = wavTargetInstrument {
+                vm.loadCustomWavSample(for: inst, from: url)
+            }
+        }
+        .sheet(item: $exportedItem) { item in
+            ActivityShareView(url: item.url)
+        }
     }
 
     private func stepColor(vel: Int, isDownbeat: Bool) -> Color {
@@ -118,4 +157,19 @@ struct SequencerView: View {
         default: return isDownbeat ? CowColors.surfaceCard : CowColors.surfacePanel
         }
     }
+}
+
+private struct ExportedFile: Identifiable {
+    let id = UUID()
+    let url: URL
+}
+
+private struct ActivityShareView: UIViewControllerRepresentable {
+    let url: URL
+
+    func makeUIViewController(context: Context) -> UIActivityViewController {
+        UIActivityViewController(activityItems: [url], applicationActivities: nil)
+    }
+
+    func updateUIViewController(_ uiViewController: UIActivityViewController, context: Context) {}
 }

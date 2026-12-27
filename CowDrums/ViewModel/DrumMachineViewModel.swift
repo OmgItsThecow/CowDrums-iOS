@@ -660,4 +660,58 @@ final class DrumMachineViewModel: ObservableObject {
         )
         audioEngine.updateSequencerState(snap)
     }
+
+    // MARK: - Export & Custom WAV Import
+
+    func exportActivePatternWav(bars: Int = 2) -> URL? {
+        let samples = kitCache[activeKit] ?? BuiltInKitSynthesizer.renderKit(activeKit)
+        let data = AudioMidiExporter.exportPatternToWav(
+            preset: activePreset,
+            slot: selectedSlot,
+            bpm: bpm,
+            swing: swing,
+            bars: bars,
+            kitSamples: samples,
+            mixer: mixer
+        )
+        let safeName = activePreset.id.replacingOccurrences(of: " ", with: "_")
+        let url = FileManager.default.temporaryDirectory.appendingPathComponent("\(safeName)_\(selectedSlot.rawValue.lowercased()).wav")
+        do {
+            try data.write(to: url, options: .atomic)
+            return url
+        } catch {
+            return nil
+        }
+    }
+
+    func exportActivePatternMidi(bars: Int = 2) -> URL? {
+        let data = AudioMidiExporter.exportPatternToMidi(
+            preset: activePreset,
+            slot: selectedSlot,
+            bpm: bpm,
+            swing: swing,
+            bars: bars
+        )
+        let safeName = activePreset.id.replacingOccurrences(of: " ", with: "_")
+        let url = FileManager.default.temporaryDirectory.appendingPathComponent("\(safeName)_\(selectedSlot.rawValue.lowercased()).mid")
+        do {
+            try data.write(to: url, options: .atomic)
+            return url
+        } catch {
+            return nil
+        }
+    }
+
+    @discardableResult
+    func loadCustomWavSample(for instrument: DrumInstrument, from url: URL) -> Bool {
+        let accessed = url.startAccessingSecurityScopedResource()
+        defer { if accessed { url.stopAccessingSecurityScopedResource() } }
+        guard let data = try? Data(contentsOf: url),
+              let pcm = WavSampleLoader.decodeWavToMono44k(data: data) else {
+            return false
+        }
+        audioEngine.setSinglePadSample(instrument, sample: pcm)
+        audioEngine.triggerPad(instrument, velocity: 0.92)
+        return true
+    }
 }
