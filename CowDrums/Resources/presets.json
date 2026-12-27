@@ -926,7 +926,8 @@
           3
         ]
       }
-    }
+    },
+    "recommendedKit": "ACOUSTIC"
   },
   {
     "id": "rock_stadium_stomp",
@@ -1175,7 +1176,6 @@
     "recommendedKit": "ROOM",
     "description": "True 12/8 triplet blues-rock shuffle with swung ride, kick pickups & ghost snares",
     "mainA": {
-      "stepCount": 12,
       "rows": {
         "KICK": [
           3,
@@ -1222,7 +1222,6 @@
       }
     },
     "varB": {
-      "stepCount": 12,
       "rows": {
         "KICK": [
           3,
@@ -1283,7 +1282,6 @@
       }
     },
     "fill": {
-      "stepCount": 12,
       "rows": {
         "KICK": [
           3,
@@ -1411,7 +1409,7 @@
         "CHH": [
           2,
           0,
-          2,
+          0,
           0,
           2,
           0,
@@ -1419,7 +1417,7 @@
           0,
           2,
           0,
-          2,
+          0,
           0,
           2,
           0,
@@ -1742,19 +1740,19 @@
         "CHH": [
           2,
           0,
-          1,
+          0,
           0,
           2,
           0,
-          1,
+          0,
           0,
           2,
           0,
-          1,
+          0,
           0,
           2,
           0,
-          1,
+          0,
           0
         ],
         "OHH": [
@@ -2307,7 +2305,8 @@
           3
         ]
       }
-    }
+    },
+    "recommendedKit": "ACOUSTIC"
   },
   {
     "id": "funk_james_brown",
@@ -3070,7 +3069,7 @@
           2,
           2,
           0,
-          2,
+          0,
           0
         ],
         "OHH": [
@@ -4016,7 +4015,7 @@
           0,
           2,
           0,
-          2,
+          0,
           2,
           2,
           0,
@@ -4108,9 +4107,9 @@
     "genre": "HIP_HOP",
     "subcategory": "Lo-Fi",
     "bpm": 80,
-    "swing": 0.35,
+    "swing": 0.24,
     "recommendedKit": "LOFI",
-    "description": "Chill late-night swung beat with soft rim & shaker",
+    "description": "Warm late-night swung beat with soft snare, rim & dusty hats",
     "mainA": {
       "rows": {
         "KICK": [
@@ -4129,83 +4128,7 @@
           0,
           0,
           0,
-          0
-        ],
-        "RIM": [
-          0,
-          0,
-          0,
-          0,
-          3,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          3,
-          0,
-          0,
-          0
-        ],
-        "CHH": [
-          2,
-          0,
-          1,
-          0,
-          2,
-          0,
-          1,
-          0,
-          2,
-          0,
-          1,
-          0,
-          2,
-          0,
-          1,
-          0
-        ],
-        "PERC": [
-          0,
-          0,
-          1,
-          0,
-          0,
-          0,
-          1,
-          0,
-          0,
-          0,
-          1,
-          0,
-          0,
-          0,
-          1,
-          0
-        ]
-      }
-    },
-    "varB": {
-      "rows": {
-        "KICK": [
-          3,
-          0,
-          0,
-          0,
-          0,
-          0,
-          1,
-          0,
-          0,
-          0,
-          3,
-          0,
-          0,
-          2,
-          0,
-          0
+          1
         ],
         "SNARE": [
           0,
@@ -4260,6 +4183,100 @@
           0,
           1,
           0
+        ]
+      }
+    },
+    "varB": {
+      "rows": {
+        "KICK": [
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          3,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "SNARE": [
+          0,
+          0,
+          0,
+          0,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          3,
+          0,
+          0,
+          0
+        ],
+        "RIM": [
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0
+        ],
+        "CHH": [
+          2,
+          0,
+          1,
+          0,
+          2,
+          0,
+          1,
+          0,
+          2,
+          0,
+          1,
+          0,
+          2,
+          0,
+          1,
+          0
+        ],
+        "PERC": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
         ]
       }
     },
@@ -4298,7 +4315,7 @@
           0,
           2,
           0,
-          2,
+          1,
           0
         ],
         "SNARE": [
@@ -4316,7 +4333,7 @@
           0,
           0,
           0,
-          0,
+          2,
           3
         ]
       }
@@ -5048,19 +5065,19 @@
         "CHH": [
           2,
           0,
-          2,
+          0,
           0,
           2,
           0,
-          2,
+          0,
           0,
           2,
           0,
-          2,
+          0,
           0,
           2,
           0,
-          2,
+          0,
           0
         ],
         "OHH": [
@@ -5142,19 +5159,19 @@
         "CHH": [
           2,
           2,
+          0,
           2,
           2,
           2,
+          0,
           2,
           2,
           2,
+          0,
           2,
           2,
           2,
-          2,
-          2,
-          2,
-          2,
+          0,
           2
         ],
         "OHH": [
@@ -5261,7 +5278,7 @@
     "subcategory": "Techno",
     "bpm": 134,
     "recommendedKit": "TECHNO_PSY",
-    "description": "Relentless warehouse 909 rumble & sizzling 16th ride",
+    "description": "Relentless warehouse 909 kick, crisp offbeat hats & driving ride",
     "mainA": {
       "rows": {
         "KICK": [
@@ -5283,20 +5300,20 @@
           0
         ],
         "CHH": [
-          2,
-          0,
           0,
           2,
-          2,
-          0,
           0,
           2,
-          2,
-          0,
           0,
           2,
+          0,
           2,
           0,
+          2,
+          0,
+          2,
+          0,
+          2,
           0,
           2
         ],
@@ -5316,24 +5333,6 @@
           0,
           0,
           3,
-          0
-        ],
-        "RIDE": [
-          0,
-          0,
-          2,
-          0,
-          0,
-          0,
-          2,
-          0,
-          0,
-          0,
-          2,
-          0,
-          0,
-          0,
-          2,
           0
         ]
       }
@@ -5376,6 +5375,24 @@
           0,
           0
         ],
+        "CHH": [
+          0,
+          2,
+          0,
+          2,
+          0,
+          2,
+          0,
+          2,
+          0,
+          2,
+          0,
+          2,
+          0,
+          2,
+          0,
+          2
+        ],
         "OHH": [
           0,
           0,
@@ -5397,19 +5414,19 @@
         "RIDE": [
           2,
           0,
-          3,
+          2,
           0,
           2,
           0,
-          3,
+          2,
           0,
           2,
           0,
-          3,
+          2,
           0,
           2,
           0,
-          3,
+          2,
           0
         ]
       }
@@ -5451,6 +5468,24 @@
           0,
           3,
           3
+        ],
+        "CLAP": [
+          0,
+          0,
+          0,
+          0,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          3,
+          0,
+          0,
+          0
         ]
       }
     }
@@ -5889,19 +5924,19 @@
         "CHH": [
           2,
           0,
-          2,
-          2,
-          2,
           0,
           2,
           2,
-          2,
+          0,
           0,
           2,
           2,
-          2,
+          0,
           0,
           2,
+          2,
+          0,
+          0,
           2
         ],
         "OHH": [
@@ -5983,19 +6018,19 @@
         "CHH": [
           2,
           2,
+          0,
           2,
           2,
           2,
+          0,
           2,
           2,
           2,
+          0,
           2,
           2,
           2,
-          2,
-          2,
-          2,
-          2,
+          0,
           2
         ],
         "OHH": [
@@ -6065,9 +6100,9 @@
     "genre": "JAZZ",
     "subcategory": "Jazz",
     "bpm": 136,
-    "swing": 0.58,
+    "swing": 0.0,
     "recommendedKit": "JAZZ_BRUSH",
-    "description": "Classic spang-a-lang ride cymbal with 2 & 4 hi-hat chick",
+    "description": "Classic spang-a-lang triplet ride cymbal with 2 & 4 hi-hat chick",
     "mainA": {
       "rows": {
         "KICK": [
@@ -6077,11 +6112,7 @@
           0,
           0,
           0,
-          0,
-          0,
           1,
-          0,
-          0,
           0,
           0,
           0,
@@ -6094,33 +6125,25 @@
           0,
           0,
           0,
-          0,
           1,
           0,
           0,
           0,
           0,
           0,
-          0,
-          0,
-          1,
-          0
+          1
         ],
         "CHH": [
           0,
           0,
           0,
-          0,
           3,
           0,
           0,
           0,
           0,
           0,
-          0,
-          0,
           3,
-          0,
           0,
           0
         ],
@@ -6128,17 +6151,13 @@
           3,
           0,
           0,
-          0,
           3,
-          0,
           0,
           2,
           3,
           0,
           0,
-          0,
           3,
-          0,
           0,
           2
         ]
@@ -6152,11 +6171,7 @@
           0,
           0,
           0,
-          0,
-          0,
           1,
-          0,
-          0,
           0,
           0,
           0,
@@ -6167,16 +6182,12 @@
         "SNARE": [
           0,
           0,
-          0,
           1,
           0,
           0,
           1,
           0,
-          0,
-          0,
           1,
-          0,
           0,
           0,
           0,
@@ -6186,35 +6197,27 @@
           0,
           0,
           0,
-          0,
           3,
           0,
           0,
           0,
           0,
           0,
-          0,
-          0,
           3,
-          0,
           0,
           0
         ],
         "RIDE": [
           3,
           0,
+          2,
+          3,
           0,
           2,
           3,
           0,
-          0,
           2,
           3,
-          0,
-          0,
-          2,
-          3,
-          0,
           0,
           2
         ]
@@ -6226,19 +6229,15 @@
           0,
           0,
           0,
+          2,
           0,
+          2,
           2,
           0,
           0,
           2,
-          2,
           0,
-          0,
-          0,
-          2,
-          0,
-          2,
-          0
+          2
         ],
         "HIGH_TOM": [
           0,
@@ -6249,20 +6248,12 @@
           0,
           0,
           0,
-          0,
-          0,
           2,
-          0,
-          0,
           0,
           0,
           0
         ],
         "LOW_TOM": [
-          0,
-          0,
-          0,
-          0,
           0,
           0,
           0,
@@ -6280,17 +6271,13 @@
           0,
           0,
           0,
-          0,
           3,
           0,
           0,
           0,
           0,
           0,
-          0,
-          0,
           3,
-          0,
           0,
           0
         ],
@@ -6306,14 +6293,11 @@
           0,
           0,
           0,
-          0,
-          0,
-          0,
-          0,
           0
         ]
       }
-    }
+    },
+    "timeSignature": "SIX_EIGHT"
   },
   {
     "id": "jazz_waltz_34",
@@ -6326,7 +6310,6 @@
     "recommendedKit": "JAZZ_BRUSH",
     "description": "Elegant 3/4 jazz waltz with swung ride & brush snare",
     "mainA": {
-      "stepCount": 12,
       "rows": {
         "KICK": [
           2,
@@ -6387,7 +6370,6 @@
       }
     },
     "varB": {
-      "stepCount": 12,
       "rows": {
         "KICK": [
           2,
@@ -6448,7 +6430,6 @@
       }
     },
     "fill": {
-      "stepCount": 12,
       "rows": {
         "SNARE": [
           0,
@@ -6518,7 +6499,6 @@
     "timeSignature": "SIX_EIGHT",
     "description": "Soulful 6/8 slow blues with gentle ride shimmer",
     "mainA": {
-      "stepCount": 12,
       "rows": {
         "KICK": [
           3,
@@ -6565,7 +6545,6 @@
       }
     },
     "varB": {
-      "stepCount": 12,
       "rows": {
         "KICK": [
           3,
@@ -6626,7 +6605,6 @@
       }
     },
     "fill": {
-      "stepCount": 12,
       "rows": {
         "KICK": [
           3,
@@ -6685,7 +6663,8 @@
           3
         ]
       }
-    }
+    },
+    "recommendedKit": "ACOUSTIC"
   },
   {
     "id": "jazz_chicago_shuffle",
@@ -6693,63 +6672,65 @@
     "genre": "JAZZ",
     "subcategory": "Blues",
     "bpm": 112,
-    "swing": 0.6,
-    "description": "Classic swung snare shuffle & walking kick",
+    "swing": 0.0,
+    "description": "True 12/8 Chicago blues shuffle with swung snare, ride & 2/4 hat chick",
     "mainA": {
       "rows": {
         "KICK": [
           3,
           0,
           0,
+          3,
+          0,
           0,
           3,
           0,
           0,
-          0,
           3,
-          0,
-          0,
-          0,
-          3,
-          0,
           0,
           0
         ],
         "SNARE": [
           0,
           0,
-          0,
           1,
           3,
           0,
-          0,
           1,
-          0,
           0,
           0,
           1,
           3,
-          0,
           0,
           1
         ],
         "RIDE": [
           3,
           0,
+          2,
+          3,
           0,
           2,
           3,
           0,
-          0,
           2,
           3,
-          0,
-          0,
-          2,
-          3,
-          0,
           0,
           2
+        ],
+        "CHH": [
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0
         ]
       }
     },
@@ -6759,53 +6740,41 @@
           3,
           0,
           0,
-          0,
           3,
-          0,
-          0,
-          0,
-          3,
-          0,
           0,
           0,
           3,
           0,
           0,
-          0
+          3,
+          0,
+          2
         ],
         "SNARE": [
           1,
           0,
-          0,
           1,
           3,
           0,
-          0,
           1,
           1,
-          0,
           0,
           1,
           3,
-          0,
           0,
           1
         ],
         "CHH": [
           3,
           0,
+          2,
+          3,
           0,
           2,
           3,
           0,
-          0,
           2,
           3,
-          0,
-          0,
-          2,
-          3,
-          0,
           0,
           2
         ]
@@ -6825,32 +6794,40 @@
           0,
           0,
           0,
-          0,
-          0,
-          0,
-          0,
           0
         ],
         "SNARE": [
           0,
           0,
           0,
-          0,
           3,
-          0,
           0,
           2,
           3,
           0,
-          0,
           2,
           3,
-          0,
           3,
           3
+        ],
+        "CRASH": [
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
         ]
       }
-    }
+    },
+    "recommendedKit": "ACOUSTIC",
+    "timeSignature": "SIX_EIGHT"
   },
   {
     "id": "jazz_fusion_groove",
@@ -7086,7 +7063,8 @@
           0
         ]
       }
-    }
+    },
+    "recommendedKit": "ACOUSTIC"
   },
   {
     "id": "latin_bossa_nova",
@@ -7879,7 +7857,7 @@
           2,
           2,
           0,
-          2,
+          0,
           0,
           3,
           0,
@@ -9290,7 +9268,6 @@
     "recommendedKit": "JAZZ_BRUSH",
     "description": "Iconic 3+2 five-four jazz groove",
     "mainA": {
-      "stepCount": 20,
       "rows": {
         "KICK": [
           2,
@@ -9383,7 +9360,6 @@
       }
     },
     "varB": {
-      "stepCount": 20,
       "rows": {
         "KICK": [
           2,
@@ -9454,7 +9430,6 @@
       }
     },
     "fill": {
-      "stepCount": 20,
       "rows": {
         "KICK": [
           2,
@@ -9556,7 +9531,6 @@
     "timeSignature": "SEVEN_EIGHT",
     "description": "Driving 2+2+3 progressive rock groove in 7/8",
     "mainA": {
-      "stepCount": 14,
       "rows": {
         "KICK": [
           3,
@@ -9609,7 +9583,6 @@
       }
     },
     "varB": {
-      "stepCount": 14,
       "rows": {
         "KICK": [
           3,
@@ -9678,7 +9651,6 @@
       }
     },
     "fill": {
-      "stepCount": 14,
       "rows": {
         "KICK": [
           3,
@@ -9761,7 +9733,8 @@
           3
         ]
       }
-    }
+    },
+    "recommendedKit": "ACOUSTIC"
   },
   {
     "id": "odd_balkan_78",
@@ -9773,7 +9746,6 @@
     "recommendedKit": "AFRO_LATIN",
     "description": "Lively 3+2+2 asymmetric folk-fusion rhythm",
     "mainA": {
-      "stepCount": 14,
       "rows": {
         "KICK": [
           3,
@@ -9842,7 +9814,6 @@
       }
     },
     "varB": {
-      "stepCount": 14,
       "rows": {
         "KICK": [
           3,
@@ -9911,7 +9882,6 @@
       }
     },
     "fill": {
-      "stepCount": 14,
       "rows": {
         "KICK": [
           3,
@@ -9989,7 +9959,6 @@
     "timeSignature": "SIX_EIGHT",
     "description": "Sweeping compound-time 6/8 rock groove",
     "mainA": {
-      "stepCount": 12,
       "rows": {
         "KICK": [
           3,
@@ -10036,7 +10005,6 @@
       }
     },
     "varB": {
-      "stepCount": 12,
       "rows": {
         "KICK": [
           3,
@@ -10097,7 +10065,6 @@
       }
     },
     "fill": {
-      "stepCount": 12,
       "rows": {
         "KICK": [
           3,
@@ -10170,7 +10137,8 @@
           3
         ]
       }
-    }
+    },
+    "recommendedKit": "ACOUSTIC"
   },
   {
     "id": "afro_log_groove",
@@ -10822,7 +10790,7 @@
           2,
           2,
           0,
-          2,
+          0,
           0
         ],
         "OHH": [
@@ -12544,7 +12512,7 @@
           0,
           2,
           0,
-          2,
+          0,
           0,
           2,
           0,
@@ -12552,7 +12520,7 @@
           0,
           2,
           0,
-          2,
+          0,
           0
         ],
         "OHH": [
@@ -12853,19 +12821,19 @@
         "CHH": [
           2,
           0,
-          2,
-          2,
-          2,
           0,
           2,
           2,
-          2,
+          0,
           0,
           2,
           2,
-          2,
+          0,
           0,
           2,
+          2,
+          0,
+          0,
           2
         ],
         "OHH": [
@@ -13555,7 +13523,7 @@
           0,
           2,
           0,
-          2,
+          0,
           2,
           3,
           0,
@@ -14105,26 +14073,22 @@
     "genre": "REGGAE_SKA",
     "subcategory": "Ska",
     "bpm": 122,
-    "swing": 0.45,
+    "swing": 0.0,
     "recommendedKit": "REGGAE_DUB",
-    "description": "Classic Skatalites swung off-beat hi-hat & rimshot on 2 & 4",
+    "description": "Classic Skatalites triplet-swung off-beat ride & rimshot on 2 & 4",
     "mainA": {
       "rows": {
         "KICK": [
           0,
           0,
           0,
-          0,
           3,
           0,
           0,
           0,
           0,
           0,
-          0,
-          0,
           3,
-          0,
           0,
           0
         ],
@@ -14132,17 +14096,13 @@
           0,
           0,
           0,
-          0,
           3,
           0,
           0,
           0,
           0,
           0,
-          0,
-          0,
           3,
-          0,
           0,
           0
         ],
@@ -14150,35 +14110,27 @@
           0,
           0,
           0,
-          0,
           3,
           0,
           0,
           0,
           0,
           0,
-          0,
-          0,
           3,
-          0,
           0,
           0
         ],
         "RIDE": [
           2,
           0,
-          0,
           2,
           3,
           0,
-          0,
           2,
           2,
-          0,
           0,
           2,
           3,
-          0,
           0,
           2
         ]
@@ -14190,17 +14142,13 @@
           1,
           0,
           0,
-          0,
           3,
-          0,
           0,
           0,
           1,
           0,
           0,
-          0,
           3,
-          0,
           0,
           0
         ],
@@ -14208,17 +14156,13 @@
           0,
           0,
           0,
-          0,
           3,
-          0,
           0,
           1,
           0,
           0,
           0,
-          0,
           3,
-          0,
           0,
           1
         ],
@@ -14226,17 +14170,13 @@
           0,
           0,
           2,
-          0,
           3,
-          0,
           0,
           2,
           0,
           0,
           2,
-          0,
           3,
-          0,
           0,
           2
         ]
@@ -14248,11 +14188,7 @@
           0,
           0,
           0,
-          0,
           3,
-          0,
-          0,
-          0,
           0,
           0,
           0,
@@ -14266,25 +14202,17 @@
           0,
           0,
           0,
-          0,
           3,
-          0,
           0,
           2,
           2,
           0,
-          0,
           2,
           3,
           0,
-          3,
-          0
+          3
         ],
         "LOW_TOM": [
-          0,
-          0,
-          0,
-          0,
           0,
           0,
           0,
@@ -14299,7 +14227,8 @@
           3
         ]
       }
-    }
+    },
+    "timeSignature": "SIX_EIGHT"
   },
   {
     "id": "ska_2tone_bounce",
@@ -15563,6 +15492,7 @@
           2,
           2,
           2,
+          0,
           2,
           2,
           2,
@@ -15570,8 +15500,7 @@
           2,
           2,
           2,
-          2,
-          2,
+          0,
           2
         ],
         "OHH": [
@@ -16253,19 +16182,19 @@
         "CHH": [
           2,
           2,
+          0,
           2,
           2,
           2,
+          0,
           2,
           2,
           2,
+          0,
           2,
           2,
           2,
-          2,
-          2,
-          2,
-          2,
+          0,
           2
         ],
         "PERC": [
@@ -17014,19 +16943,19 @@
         "CHH": [
           2,
           0,
-          2,
+          0,
           0,
           2,
           0,
-          2,
+          0,
           0,
           2,
           0,
-          2,
+          0,
           0,
           2,
           0,
-          2,
+          0,
           0
         ],
         "OHH": [
@@ -17108,19 +17037,19 @@
         "CHH": [
           2,
           2,
+          0,
           2,
           2,
           2,
+          0,
           2,
           2,
           2,
+          0,
           2,
           2,
           2,
-          2,
-          2,
-          2,
-          2,
+          0,
           2
         ],
         "OHH": [
@@ -17287,19 +17216,19 @@
         "CHH": [
           2,
           0,
-          2,
-          2,
-          2,
           0,
           2,
           2,
-          2,
+          0,
           0,
           2,
           2,
-          2,
+          0,
           0,
           2,
+          2,
+          0,
+          0,
           2
         ]
       }
@@ -17565,7 +17494,7 @@
         "CHH": [
           1,
           0,
-          2,
+          0,
           2,
           1,
           0,
@@ -17573,7 +17502,7 @@
           2,
           1,
           0,
-          2,
+          0,
           2,
           1,
           0,
@@ -17651,7 +17580,6 @@
     "recommendedKit": "INDIE_GARAGE",
     "description": "125 BPM indie-pop groove with syncopated kick, wood-rim/clap snap, choked open hats & short low-tom turnaround",
     "mainA": {
-      "stepCount": 16,
       "rows": {
         "KICK": [
           3,
@@ -17725,11 +17653,9 @@
           0,
           2
         ]
-      },
-      "bassNotes": {}
+      }
     },
     "varB": {
-      "stepCount": 16,
       "rows": {
         "KICK": [
           3,
@@ -17875,11 +17801,9 @@
           1,
           0
         ]
-      },
-      "bassNotes": {}
+      }
     },
     "fill": {
-      "stepCount": 16,
       "rows": {
         "KICK": [
           3,
@@ -17971,8 +17895,7 @@
           0,
           3
         ]
-      },
-      "bassNotes": {}
+      }
     }
   },
   {
@@ -18191,7 +18114,8 @@
           0
         ]
       }
-    }
+    },
+    "recommendedKit": "ACOUSTIC"
   },
   {
     "id": "indiepop_electro",
@@ -18268,7 +18192,7 @@
           0,
           2,
           0,
-          2,
+          0,
           0,
           2,
           0,
@@ -18336,7 +18260,7 @@
         "CHH": [
           2,
           0,
-          2,
+          0,
           2,
           2,
           0,
@@ -18344,7 +18268,7 @@
           2,
           2,
           0,
-          2,
+          0,
           2,
           2,
           0,
@@ -18957,7 +18881,7 @@
           0,
           2,
           0,
-          2,
+          0,
           0,
           2,
           0,
@@ -18965,7 +18889,7 @@
           0,
           2,
           0,
-          2,
+          0,
           0
         ],
         "OHH": [
@@ -19687,6 +19611,7 @@
         "CHH": [
           2,
           2,
+          0,
           2,
           2,
           2,
@@ -19694,8 +19619,7 @@
           2,
           2,
           2,
-          2,
-          2,
+          0,
           2,
           2,
           2,
@@ -20188,7 +20112,7 @@
           0,
           2,
           0,
-          2,
+          0,
           2,
           2,
           0,
@@ -21398,7 +21322,6 @@
     "recommendedKit": "ROOM",
     "description": "Stevie Ray Vaughan / ZZ Top driving 12/8 triplet shuffle with snare ghost roll",
     "mainA": {
-      "stepCount": 12,
       "rows": {
         "KICK": [
           3,
@@ -21445,7 +21368,6 @@
       }
     },
     "varB": {
-      "stepCount": 12,
       "rows": {
         "KICK": [
           3,
@@ -21506,7 +21428,6 @@
       }
     },
     "fill": {
-      "stepCount": 12,
       "rows": {
         "KICK": [
           3,
