@@ -133,9 +133,10 @@ final class DrumMachineViewModel: ObservableObject {
             let sf2 = self.repo.loadBundledSf2Data()
             let kitSamples: [DrumInstrument: [Float]]
             if let sf2 {
-                kitSamples = SoundFont2Parser.loadKitSamples(data: sf2, bank: 128, preset: kit.sf2Preset, applyLoFi: kit.applyLoFiFilter, targetSampleRate: targetRate)
+                let loaded = SoundFont2Parser.loadKitSamples(data: sf2, bank: 128, preset: kit.sf2Preset, applyLoFi: kit.applyLoFiFilter, targetSampleRate: targetRate)
+                kitSamples = loaded.isEmpty ? BuiltInKitSynthesizer.renderKit(kit) : loaded
             } else {
-                kitSamples = [:]
+                kitSamples = BuiltInKitSynthesizer.renderKit(kit)
             }
             let bassSamples: [Int: [Float]]
             if let sf2 {
@@ -435,8 +436,14 @@ final class DrumMachineViewModel: ObservableObject {
         isLoadingSound = true
         let targetRate = isLowRam ? (SoundFont2Parser.sampleRate / 2) : SoundFont2Parser.sampleRate
         DispatchQueue.global(qos: .userInitiated).async { [weak self] in
-            guard let self, let sf2 = self.repo.loadBundledSf2Data() else { return }
-            let samples = SoundFont2Parser.loadKitSamples(data: sf2, bank: 128, preset: kit.sf2Preset, applyLoFi: kit.applyLoFiFilter, targetSampleRate: targetRate)
+            guard let self else { return }
+            let samples: [DrumInstrument: [Float]]
+            if let sf2 = self.repo.loadBundledSf2Data() {
+                let loaded = SoundFont2Parser.loadKitSamples(data: sf2, bank: 128, preset: kit.sf2Preset, applyLoFi: kit.applyLoFiFilter, targetSampleRate: targetRate)
+                samples = loaded.isEmpty ? BuiltInKitSynthesizer.renderKit(kit) : loaded
+            } else {
+                samples = BuiltInKitSynthesizer.renderKit(kit)
+            }
             DispatchQueue.main.async {
                 if isLowRam || self.lowRamDegradation {
                     self.kitCache.removeAll()
